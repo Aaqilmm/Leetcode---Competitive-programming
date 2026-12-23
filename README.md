@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0029-divide-two-integers) |
 | [0258-add-digits](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0258-add-digits) |
 | [0396-rotate-function](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0396-rotate-function) |
 | [0412-fizz-buzz](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0412-fizz-buzz) |
@@ -418,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0029-divide-two-integers) |
 | [1386-cinema-seat-allocation](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
