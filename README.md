@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0029-divide-two-integers) |
 | [0258-add-digits](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0258-add-digits) |
 | [0319-bulb-switcher](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0319-bulb-switcher) |
+| [0371-sum-of-two-integers](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0371-sum-of-two-integers) |
 | [0396-rotate-function](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0396-rotate-function) |
 | [0412-fizz-buzz](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0415-add-strings) |
@@ -421,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0029-divide-two-integers) |
+| [0371-sum-of-two-integers](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0371-sum-of-two-integers) |
 | [1386-cinema-seat-allocation](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
