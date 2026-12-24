@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0029-divide-two-integers) |
 | [0258-add-digits](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0396-rotate-function) |
 | [0412-fizz-buzz](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0415-add-strings) |
@@ -574,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
