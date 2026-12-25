@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0553-optimal-division](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0553-optimal-division) |
 | [0598-range-addition-ii](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0728-self-dividing-numbers) |
 | [0877-stone-game](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0877-stone-game) |
 | [0883-projection-area-of-3d-shapes](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0883-projection-area-of-3d-shapes) |
@@ -323,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0099-recover-binary-search-tree](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0099-recover-binary-search-tree) |
 | [0547-number-of-provinces](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/1267-count-servers-that-communicate) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -333,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/1267-count-servers-that-communicate) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2685-count-the-number-of-complete-components](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/2685-count-the-number-of-complete-components) |
@@ -423,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0029-divide-two-integers) |
 | [0371-sum-of-two-integers](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0371-sum-of-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
