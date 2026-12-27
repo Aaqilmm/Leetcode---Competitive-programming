@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0396-rotate-function](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0486-predict-the-winner) |
+| [0539-minimum-time-difference](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0539-minimum-time-difference) |
 | [0553-optimal-division](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0553-optimal-division) |
 | [0598-range-addition-ii](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0628-maximum-product-of-three-numbers) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0018-4sum) |
 | [0147-insertion-sort-list](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0147-insertion-sort-list) |
+| [0539-minimum-time-difference](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0539-minimum-time-difference) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/1331-rank-transform-of-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0486-predict-the-winner) |
+| [0539-minimum-time-difference](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0539-minimum-time-difference) |
 | [0553-optimal-division](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0553-optimal-division) |
 | [0598-range-addition-ii](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0628-maximum-product-of-three-numbers) |
@@ -234,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0415-add-strings) |
+| [0539-minimum-time-difference](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0539-minimum-time-difference) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1154-day-of-the-year](https://github.com/Aaqilmm/Leetcode---Competitive-programming/tree/master/1154-day-of-the-year) |
